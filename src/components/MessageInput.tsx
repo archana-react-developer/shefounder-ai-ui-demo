@@ -33,7 +33,7 @@ export const MessageInput: FC<Props> = ({ onSend, disabled }) => {
         <button
           type="submit"
           disabled={disabled}
-          className="rounded-xl px-3 py-2 text-sm font-medium border border-emerald-500 disabled:opacity-50 hover:bg-emerald-500 hover:text-slate-900 transition"
+          className="rounded-xl px-3 text-black py-2 text-sm font-medium border border-emerald-500 disabled:opacity-50 hover:bg-emerald-500 hover:text-slate-900 transition"
         >
           Send
         </button>
